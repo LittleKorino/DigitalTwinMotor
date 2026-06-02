@@ -1,0 +1,20 @@
+2026-06-02 10:29:28,417 - root - DEBUG - Input directory: C:\Users\nraja\SimplicityStudio\v5_workspace\ml_magic_wand_si91x\config\tflite
+2026-06-02 10:29:28,417 - root - DEBUG - Output directory: C:\Users\nraja\AppData\Local\Temp\apack_aiml.mvp-compiler14656992125691794557\output
+2026-06-02 10:29:28,417 - root - DEBUG - Part Number: siwg917m111mgtba
+2026-06-02 10:29:28,418 - root - DEBUG - Found tflite file: C:\Users\nraja\SimplicityStudio\v5_workspace\ml_magic_wand_si91x\config\tflite\magic_wand_model.tflite
+2026-06-02 10:29:28,418 - root - DEBUG - Board platform selected: si91x
+2026-06-02 10:29:28,419 - root - DEBUG - OS: win32
+2026-06-02 10:29:28,419 - root - DEBUG - Executable selected: ./mvp_compiler.exe
+2026-06-02 10:29:36,472 - root - DEBUG - Running version: 0.3.0+gb4d9e231c.d20250908
+NPU Toolkit version: b4d9e231 (2025-03-28)
+TF-Lite Micro version: 6fc405dd (2025-03-07)
+
+
+2026-06-02 10:29:44,456 - root - DEBUG - compiler ran with these arguments: ['./mvp_compiler.exe', '--accelerator', 'mvpv1', '--platform', 'si91x', '--weights-paging', '--output', WindowsPath('C:/Users/nraja/SimplicityStudio/v5_workspace/ml_magic_wand_si91x/config/temp'), '-x', 'codegen.profiler_enabled=1', '-x', 'codegen.shorten_paths=1', WindowsPath('C:/Users/nraja/SimplicityStudio/v5_workspace/ml_magic_wand_si91x/config/tflite/magic_wand_model.tflite')]
+2026-06-02 10:29:44,456 - root - DEBUG - compiler executable returned 0
+2026-06-02 10:29:44,457 - root - DEBUG - model compiled in archive: C:\Users\nraja\SimplicityStudio\v5_workspace\ml_magic_wand_si91x\config\temp\magic_wand_model-mvpv1-e8ab8296.zip
+2026-06-02 10:29:44,651 - root - DEBUG - archive extracted to C:\Users\nraja\SimplicityStudio\v5_workspace\ml_magic_wand_si91x\config\temp\magic_wand_model-mvpv1-e8ab8296
+2026-06-02 10:29:49,177 - root - DEBUG - model files moved to C:\Users\nraja\AppData\Local\Temp\apack_aiml.mvp-compiler14656992125691794557\output
+2026-06-02 10:29:49,178 - root - DEBUG - deleted: C:\Users\nraja\SimplicityStudio\v5_workspace\ml_magic_wand_si91x\config\temp\magic_wand_model-mvpv1-e8ab8296.zip
+2026-06-02 10:29:49,231 - root - DEBUG - deleted: C:\Users\nraja\SimplicityStudio\v5_workspace\ml_magic_wand_si91x\config\temp\magic_wand_model-mvpv1-e8ab8296
+2026-06-02 10:29:49,235 - root - DEBUG - generated C:\Users\nraja\AppData\Local\Temp\apack_aiml.mvp-compiler14656992125691794557\output/sl_ml_model_magic_wand_model.h for model: magic_wand_model

@@ -1,0 +1,24 @@
+#CRC Codes for initially generated config files -- do not modify!
+FreeRTOSConfig.h=-1771758151
+RTE_Device_917.h=-2069196116
+SEGGER_RTT_Conf.h=-96194652
+btl_gpio_activation_cfg.h=-1341505428
+pin_config.h=1450675604
+sl_board_configuration.h=-559764842
+sl_board_control.h=1349580067
+sl_core_config.h=-119586893
+sl_driver_mvp_config.h=-49172521
+sl_gpio_board.h=-1265080859
+sl_nn_mvp_config.h=1719539729
+sl_si91x_dma_config.h=-1624331129
+sl_si91x_gpdma_config.h=-241813503
+sl_si91x_icm40627_config.h=-1560461287
+sl_si91x_mvp_config.h=71183514
+sl_si91x_rgb_led_config.h=-1593710096
+sl_si91x_rgb_led_init_config.h=-1098608397
+sl_si91x_ssi_ulp_primary_common_config.h=-1189700854
+sl_si91x_ssi_ulp_primary_config.h=884302524
+sl_si91x_stack_size_config.h=1151736032
+sl_sleeptimer_config.h=1360009810
+sl_tflite_micro_config.h=-326209699
+tflite/magic_wand_model.tflite=407255736

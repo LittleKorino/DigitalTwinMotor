@@ -1,0 +1,1089 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+TERMS OF USE - SILICON LABORATORIES INC.
+(With respect to Silicon Labs software components, this Software Bill of Materials (SBOM) is based upon Silicon Labs'
+review and analysis of the code version when released.  It is provided "AS IS" and does not modify, change or alter
+the terms or conditions of your use of Silicon Labs' software and/or SDKs based upon license terms and/or agreements
+associated with this software or SDKs when distributed to you, received by you, or installed by you.  Further, no
+warranties or obligations are created by this SBOM.  It is your obligation to comply with the terms of licenses
+referenced in this SBOM.)
+-->
+<bom xmlns="http://cyclonedx.org/schema/bom/1.6" version="1">
+  <metadata>
+    <timestamp>2026-06-02T04:59:27Z</timestamp>
+    <authors>
+      <author>
+        <name>Silicon Laboratories, Inc.</name>
+      </author>
+    </authors>
+  </metadata>
+  <components>
+    <component bom-ref="aiml:2.1.3" type="library">
+      <supplier>
+        <name>Silicon Laboratories Inc.</name>
+      </supplier>
+      <name>Silicon Labs AI/ML</name>
+      <version>2.1.3</version>
+      <components>
+        <component bom-ref="aiml:2.1.3:imu_driver_si91x" type="library">
+          <name>IMU Driver for si91x ML applications</name>
+          <version>2.1.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="aiml:2.1.3:tflite-micro" type="library">
+          <name>TensorFlow Lite Micro</name>
+          <version>2.1.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Apache-2.0 AND MSLA</expression>
+          </licenses>
+          <pedigree>
+            <ancestors>
+              <component bom-ref="tflite-micro:ea8db00ab35" type="library">
+                <supplier>
+                  <name>The Tensorflow Authors</name>
+                </supplier>
+                <name>Tensorflow Lite for Microcontrollers</name>
+                <version>ea8db00ab35</version>
+                <purl>pkg:github/tensorflow/tflite-micro@ea8db00ab35</purl>
+                <pedigree>
+                  <notes>Tensorflow Lite for Microcontrollers library as it was on GitHub, at commit hash ea8db00ab35</notes>
+                </pedigree>
+                <externalReferences>
+                  <reference type="website">
+                    <url>https://github.com/tensorflow/tflite-micro</url>
+                  </reference>
+                </externalReferences>
+              </component>
+            </ancestors>
+          </pedigree>
+        </component>
+        <component bom-ref="aiml:2.1.3:tensorflow_dependency_flatbuffers" type="library">
+          <name>Flatbuffers</name>
+          <version>2.1.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Apache-2.0</expression>
+          </licenses>
+          <pedigree>
+            <ancestors>
+              <component bom-ref="tensorflow_dependency_flatbuffers:07a8b5cb5a1085b7a3d7348ca547ec2643ca18c2" type="library">
+                <supplier>
+                  <name>Google Inc.</name>
+                </supplier>
+                <name>Flatbuffers</name>
+                <version>07a8b5cb5a1085b7a3d7348ca547ec2643ca18c2</version>
+                <purl>pkg:github/google/flatbuffers@07a8b5cb5a1085b7a3d7348ca547ec2643ca18c2</purl>
+                <pedigree>
+                  <notes>Only "include/" folder copied from Flatbuffers GitHub repo, commit hash 07a8b5cb5a1085b7a3d7348ca547ec2643ca18c2</notes>
+                </pedigree>
+                <externalReferences>
+                  <reference type="website">
+                    <url>https://github.com/google/flatbuffers</url>
+                  </reference>
+                </externalReferences>
+              </component>
+            </ancestors>
+          </pedigree>
+        </component>
+        <component bom-ref="aiml:2.1.3:tensorflow_dependency_gemmlowp" type="library">
+          <name>Low Precision General Matrix Multiplication (GEMMLOWP)</name>
+          <version>2.1.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Apache-2.0</expression>
+          </licenses>
+          <pedigree>
+            <ancestors>
+              <component bom-ref="tensorflow_dependency_gemmlowp:719139ce755a0" type="library">
+                <supplier>
+                  <name>The Gemmlowp Authors</name>
+                </supplier>
+                <name>Gemmlowp</name>
+                <version>719139ce755a0</version>
+                <purl>pkg:github/google/gemmlowp@719139ce755a0</purl>
+                <pedigree>
+                  <notes>Few header files copied from "fixedpoint" and "internal" folders from Gemmlowp GitHub repo, commit hash 719139ce755a0</notes>
+                </pedigree>
+                <externalReferences>
+                  <reference type="website">
+                    <url>https://github.com/google/gemmlowp</url>
+                  </reference>
+                </externalReferences>
+              </component>
+            </ancestors>
+          </pedigree>
+        </component>
+        <component bom-ref="aiml:2.1.3:tensorflow_dependency_ruy" type="library">
+          <name>Ruy Matrix Multiplication</name>
+          <version>2.1.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Apache-2.0</expression>
+          </licenses>
+          <pedigree>
+            <ancestors>
+              <component bom-ref="tensorflow_dependency_ruy:5bb02fbf90824" type="library">
+                <supplier>
+                  <name>Google LLC</name>
+                </supplier>
+                <name>Ruy</name>
+                <version>5bb02fbf90824</version>
+                <purl>pkg:github/google/ruy@5bb02fbf90824</purl>
+                <pedigree>
+                  <notes>Only profiler instrumentation header copied from GitHub repo, commit hash 5bb02fbf90824</notes>
+                </pedigree>
+                <externalReferences>
+                  <reference type="website">
+                    <url>https://github.com/google/ruy</url>
+                  </reference>
+                </externalReferences>
+              </component>
+            </ancestors>
+          </pedigree>
+        </component>
+        <component bom-ref="aiml:2.1.3:tensorflow_debug_log_iostream" type="library">
+          <name>Debug Logging using IO Stream</name>
+          <version>2.1.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="aiml:2.1.3:tensorflow_lite_micro_accelerated_kernels" type="library">
+          <name>MVPv1 Accelerated Kernels</name>
+          <version>2.1.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+      </components>
+    </component>
+    <component bom-ref="wiseconnect3_sdk:3.5.2" type="library">
+      <name>WiSeConnect 3 SDK</name>
+      <version>3.5.2</version>
+      <components>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:SIWG917M111MGTBA" type="library">
+          <name>SIWG917M111MGTBA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:brd2605a" type="library">
+          <name>BRD2605A</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:dma_ulp_component" type="library">
+          <name>PM ULP DMA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:pm_ps2_component" type="library">
+          <name>PM PS2 Component</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:si91x_memory_default_config" type="library">
+          <name>Default RAM Memory Configuration</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_gpdma" type="library">
+          <name>GPDMA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_icm40627" type="library">
+          <name>ICM40627 6-axis Inertial Sensor (IMU)</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_si91x_rgb_led_917" type="library">
+          <name>RGB LED</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_ssi_instance" type="library">
+          <name>SSI</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sleeptimer_si91x" type="library">
+          <name>Sleep Timer for Si91x</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:ssi_ulp_component" type="library">
+          <name>PM ULP SSI</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:syscalls" type="library">
+          <name>System Calls</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_opamp" type="library">
+          <name>OPAMP</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:wiseconnect_toolchain_gcc_standard" type="library">
+          <name>GCC Toolchain Standard Linker</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_gpdma" type="library">
+          <name>ROM DRIVER GPDMA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_egpio" type="library">
+          <name>EGPIO</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:cmsis_usart" type="library">
+          <name>CMSIS USART</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Apache-2.0 AND Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_headers" type="library">
+          <name>System-Level API Headers</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_spi" type="library">
+          <name>SPI</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:cmsis_driver_headers" type="library">
+          <name>CMSIS Driver Header Files</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Apache-2.0</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:wiseconnect_toolchain_plugin" type="library">
+          <name>GCC Toolchain Support</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_aux_reference_volt_config" type="library">
+          <name>AUX REFERENCE VOLT</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_si91x_mcu" type="library">
+          <name>Si91x MCU Subsystem</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_time_period" type="library">
+          <name>TIME PERIOD</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:external_psram_8mb" type="library">
+          <name>8MB PSRAM (External)</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_clock_manager" type="library">
+          <name>Clock Manager</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_usart" type="library">
+          <name>USART</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_udma_wrapper" type="library">
+          <name>ROM DRIVER UDMA WRAPPER</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:freertos_config" type="library">
+          <name>SL SI91X FreeRTOS Configuration</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MIT</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_packing" type="library">
+          <name>ROM DRIVER PACKING</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_clks" type="library">
+          <name>ROM DRIVER CLOCK</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_bod" type="library">
+          <name>BOD</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:cmsis_udma" type="library">
+          <name>CMSIS UDMA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA AND Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:cmsis_common_driver" type="library">
+          <name>CMSIS COMMON DRIVER</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_udma" type="library">
+          <name>UDMA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_gpio_peripheral" type="library">
+          <name>SL GPIO Peripheral</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_udma" type="library">
+          <name>ROM DRIVER UDMA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_dac" type="library">
+          <name>DAC</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:opn_config" type="library">
+          <name>opn config</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_ulpss_clk" type="library">
+          <name>ULPSS CLOCK</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_adc" type="library">
+          <name>ADC</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_romtable" type="library">
+          <name>ROM TABLE</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_reg_spi" type="library">
+          <name>REG SPI</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_romtable_headers" type="library">
+          <name>ROM Table Header</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_crc" type="library">
+          <name>ROM DRIVER CRC</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_gpdma" type="library">
+          <name>GPDMA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_headers" type="library">
+          <name>RSI Peripheral Headers</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:external_flash_none" type="library">
+          <name>No External Flash</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_dma" type="library">
+          <name>DMA</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:si91x_mem_config_1" type="library">
+          <name>MEMORY_MCU_BASIC_WIRELESS_ADVANCED</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_userconfig" type="library">
+          <name>RSI User Configuration</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:cmsis_spi" type="library">
+          <name>CMSIS SPI</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Apache-2.0</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_bjt_temperature_sensor" type="library">
+          <name>BJT Temperature Sensor</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:cmsis_peripheral_headers" type="library">
+          <name>CMSIS Peripheral Header Files</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA AND Apache-2.0</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_gpio" type="library">
+          <name>GPIO</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_rtc" type="library">
+          <name>RTC</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_ipmu" type="library">
+          <name>IPMU</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:udma_linker_config" type="library">
+          <name>UDMA Linker Configuration</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:board_configuration_headers" type="library">
+          <name>Board Configuration Header Files</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_adc" type="library">
+          <name>ADC</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_egpio" type="library">
+          <name>ROM DRIVER EGPIO</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_temp_sensor" type="library">
+          <name>TEMPERATURE SENSOR</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:si91x_device_init_nvic" type="library">
+          <name>NVIC Interrupt Priorities Configuration for FreeRTOS</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:systemlevel_pll" type="library">
+          <name>PLL</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_board" type="library">
+          <name>Si91x SoC Board Configurations</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>MSLA AND Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:brd2605a_config" type="library">
+          <name>brd2605a config</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_clock_update" type="library">
+          <name>CLOCK UPDATE</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:si91x_debug" type="library">
+          <name>Debug Unit</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:si91x_common_flash" type="library">
+          <name>Common Flash Component</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_chip" type="library">
+          <name>Core</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_sysrtc" type="library">
+          <name>SYSRTC</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_udma_wrapper" type="library">
+          <name>UDMA WRAPPER</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:si91x_stack_size_configuration" type="library">
+          <name>SiW91x Stack Size Configuration</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:cmsis_usart_driver" type="library">
+          <name>CMSIS USART DRIVER</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:romdriver_ulpss" type="library">
+          <name>ROM DRIVER ULPSS</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:rsilib_crc" type="library">
+          <name>CRC</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:sl_ssi" type="library">
+          <name>SSI</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:iostream_rtt_si91x" type="library">
+          <name>IO Stream:SI91X RTT</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="wiseconnect3_sdk:3.5.2:driver_mvp_hal_si91x" type="library">
+          <name>MVP HAL</name>
+          <version>3.5.2</version>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+      </components>
+    </component>
+    <component bom-ref="simplicity_sdk:2025.6.3" type="library">
+      <supplier>
+        <name>Silicon Laboratories, Inc.</name>
+      </supplier>
+      <name>Simplicity SDK Suite</name>
+      <version>2025.6.3</version>
+      <components>
+        <component bom-ref="simplicity_sdk:2025.6.3:bootloader_gpio_activation" type="library">
+          <name>GPIO activation</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:cpp_support" type="library">
+          <name>Toolchain: C++ Support</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:emlib_common" type="library">
+          <name>Common Headers</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:sl_main" type="library">
+          <name>System Setup (sl_main)</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:event_handler" type="library">
+          <name>Event Handler</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:sl_main_memory_init" type="library">
+          <name>sl_main Setup</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:atomic" type="library">
+          <name>Atomic Operations Library</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:code_classification" type="library">
+          <name>Code Classification</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:status" type="library">
+          <name>Status Codes Definitions</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:toolchain_variant_arm" type="library">
+          <name>Toolchain for ARM</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:sl_assert" type="library">
+          <name>Assert Functions</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:component_catalog" type="library">
+          <name>Component Catalog</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:sl_core" type="library">
+          <name>core</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:cmsis_core" type="library">
+          <name>CMSIS-Core</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Apache 2.0</expression>
+          </licenses>
+          <pedigree>
+            <ancestors>
+              <component bom-ref="cmsis_core:5.8.0" type="library">
+                <supplier>
+                  <name>ARM-software</name>
+                </supplier>
+                <name>CMSIS_5</name>
+                <version>5.8.0</version>
+                <purl>pkg:github/ARM-software/CMSIS_5@5.8.0</purl>
+                <pedigree>
+                  <notes>The CMSIS is a set of tools, APIs, frameworks, and work flows</notes>
+                </pedigree>
+                <externalReferences>
+                  <reference type="website">
+                    <url>https://github.com/ARM-software/CMSIS_5</url>
+                  </reference>
+                </externalReferences>
+              </component>
+            </ancestors>
+          </pedigree>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:sleeptimer" type="library">
+          <name>Sleep Timer</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:sl_common" type="library">
+          <name>Common Functions</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:sl_main_init" type="library">
+          <name>sl main Init</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:sl_main_process_action" type="library">
+          <name>sl_main Process Action</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:slist" type="library">
+          <name>Single Link List</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:iostream" type="library">
+          <name>IO Stream</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:enum" type="library">
+          <name>Enumerations</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:segger_rtt" type="library">
+          <name>SEGGER RTT</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Segger</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:compute_util" type="library">
+          <name>Compute utilities</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:nn_mvp" type="library">
+          <name>MVP NN</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib and MSLA</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:cmsis_nn" type="library">
+          <name>CMSIS-NN</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Apache-2.0</expression>
+          </licenses>
+          <pedigree>
+            <ancestors>
+              <component bom-ref="cmsis_nn:3f773cbf8f5" type="library">
+                <supplier>
+                  <name>ARM-software</name>
+                </supplier>
+                <name>CMSIS-NN</name>
+                <version>3f773cbf8f5</version>
+                <purl>pkg:github/ARM-software/CMSIS-NN@3f773cbf8f5</purl>
+                <pedigree>
+                  <notes>CMSIS NN Library as packaged and released by ARM-software, version 4.1.0, tag 23.08, commit hash 3f773cbf8f5</notes>
+                </pedigree>
+                <externalReferences>
+                  <reference type="website">
+                    <url>https://github.com/ARM-software/CMSIS-NN</url>
+                  </reference>
+                </externalReferences>
+              </component>
+            </ancestors>
+          </pedigree>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:driver_mvp" type="library">
+          <name>MVP Driver</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:nn_util" type="library">
+          <name>NN Utilities</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:math" type="library">
+          <name>Math</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:math_mvp" type="library">
+          <name>MVP Math</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+        <component bom-ref="simplicity_sdk:2025.6.3:math_types" type="library">
+          <name>Math Types</name>
+          <version>2025.6.3</version>
+	      <supplier>
+	        <name>Silicon Laboratories, Inc.</name>
+	      </supplier>
+          <licenses>
+            <expression>Zlib</expression>
+          </licenses>
+        </component>
+      </components>
+    </component>
+  </components>
+</bom>

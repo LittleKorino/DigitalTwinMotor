@@ -1,0 +1,1059 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="uc.module.setup.componentSetup.com.silabs.ss.framework.project.toolchain.core.default#com.silabs.ss.tool.ide.arm.toolchain.gnu.cdt:12.2.1.20221205.gcc" propertyScope="project">
+  <folder name="aiml_2.1.3">
+    <folder name="src">
+      <folder name="drivers">
+        <folder name="imu">
+          <file name="sl_si91x_imu_icm40627.c" uri="studio:/sdk/extension/aiml-extension/src/drivers/imu/sl_si91x_imu_icm40627.c"/>
+          <file name="sl_si91x_imu_fuse.c" uri="studio:/sdk/extension/aiml-extension/src/drivers/imu/sl_si91x_imu_fuse.c"/>
+          <file name="sl_si91x_imu_dcm.c" uri="studio:/sdk/extension/aiml-extension/src/drivers/imu/sl_si91x_imu_dcm.c"/>
+          <file name="sl_si91x_imu_math.c" uri="studio:/sdk/extension/aiml-extension/src/drivers/imu/sl_si91x_imu_math.c"/>
+        </folder>
+      </folder>
+      <folder name="utils">
+        <file name="debug_log.cc" uri="studio:/sdk/extension/aiml-extension/src/utils/debug_log.cc"/>
+      </folder>
+      <folder name="tflite">
+        <file name="sl_tflite_micro_init.cc" uri="studio:/sdk/extension/aiml-extension/src/tflite/sl_tflite_micro_init.cc"/>
+      </folder>
+      <folder name="kernels">
+        <folder name="mvp1">
+          <file name="add.cc" uri="studio:/sdk/extension/aiml-extension/src/kernels/mvp1/add.cc"/>
+          <file name="conv.cc" uri="studio:/sdk/extension/aiml-extension/src/kernels/mvp1/conv.cc"/>
+          <file name="depthwise_conv.cc" uri="studio:/sdk/extension/aiml-extension/src/kernels/mvp1/depthwise_conv.cc"/>
+          <file name="fully_connected.cc" uri="studio:/sdk/extension/aiml-extension/src/kernels/mvp1/fully_connected.cc"/>
+          <file name="mul.cc" uri="studio:/sdk/extension/aiml-extension/src/kernels/mvp1/mul.cc"/>
+          <file name="pooling.cc" uri="studio:/sdk/extension/aiml-extension/src/kernels/mvp1/pooling.cc"/>
+          <file name="transpose_conv.cc" uri="studio:/sdk/extension/aiml-extension/src/kernels/mvp1/transpose_conv.cc"/>
+        </folder>
+      </folder>
+    </folder>
+    <folder name="inc">
+      <folder name="drivers">
+        <folder name="imu">
+          <file name="sl_si91x_imu.h" uri="studio:/sdk/extension/aiml-extension/inc/drivers/imu/sl_si91x_imu.h"/>
+        </folder>
+      </folder>
+      <folder name="tflite">
+        <file name="sl_tflite_micro_init.h" uri="studio:/sdk/extension/aiml-extension/inc/tflite/sl_tflite_micro_init.h"/>
+        <file name="sl_tflite_micro_debug_log.h" uri="studio:/sdk/extension/aiml-extension/inc/tflite/sl_tflite_micro_debug_log.h"/>
+      </folder>
+    </folder>
+    <folder name="third_party">
+      <folder name="flatbuffers">
+        <folder name="include">
+          <folder name="flatbuffers">
+            <file name="allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/allocator.h"/>
+            <file name="array.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/array.h"/>
+            <file name="base.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/base.h"/>
+            <file name="buffer.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/buffer.h"/>
+            <file name="buffer_ref.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/buffer_ref.h"/>
+            <file name="default_allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/default_allocator.h"/>
+            <file name="detached_buffer.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/detached_buffer.h"/>
+            <file name="flatbuffer_builder.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/flatbuffer_builder.h"/>
+            <file name="flatbuffers.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/flatbuffers.h"/>
+            <file name="flexbuffers.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/flexbuffers.h"/>
+            <file name="stl_emulation.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/stl_emulation.h"/>
+            <file name="string.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/string.h"/>
+            <file name="struct.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/struct.h"/>
+            <file name="table.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/table.h"/>
+            <file name="util.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/util.h"/>
+            <file name="vector.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/vector.h"/>
+            <file name="vector_downward.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/vector_downward.h"/>
+            <file name="verifier.h" uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include/flatbuffers/verifier.h"/>
+          </folder>
+        </folder>
+      </folder>
+      <folder name="gemmlowp">
+        <folder name="fixedpoint">
+          <file name="fixedpoint.h" uri="studio:/sdk/extension/aiml-extension/third_party/gemmlowp/fixedpoint/fixedpoint.h"/>
+          <file name="fixedpoint_neon.h" uri="studio:/sdk/extension/aiml-extension/third_party/gemmlowp/fixedpoint/fixedpoint_neon.h"/>
+          <file name="fixedpoint_sse.h" uri="studio:/sdk/extension/aiml-extension/third_party/gemmlowp/fixedpoint/fixedpoint_sse.h"/>
+        </folder>
+        <folder name="internal">
+          <file name="detect_platform.h" uri="studio:/sdk/extension/aiml-extension/third_party/gemmlowp/internal/detect_platform.h"/>
+        </folder>
+      </folder>
+      <folder name="ruy">
+        <folder name="ruy">
+          <folder name="profiler">
+            <file name="instrumentation.h" uri="studio:/sdk/extension/aiml-extension/third_party/ruy/ruy/profiler/instrumentation.h"/>
+          </folder>
+        </folder>
+      </folder>
+      <folder name="tflite-micro">
+        <folder name="tensorflow">
+          <folder name="lite">
+            <folder name="c">
+              <file name="builtin_op_data.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/c/builtin_op_data.h"/>
+              <file name="c_api_types.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/c/c_api_types.h"/>
+              <file name="common.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/c/common.h"/>
+            </folder>
+            <folder name="core">
+              <folder name="api">
+                <file name="error_reporter.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/core/api/error_reporter.h"/>
+                <file name="flatbuffer_conversions.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/core/api/flatbuffer_conversions.h"/>
+                <file name="op_resolver.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/core/api/op_resolver.h"/>
+                <file name="tensor_utils.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/core/api/tensor_utils.h"/>
+              </folder>
+              <folder name="c">
+                <file name="builtin_op_data.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/core/c/builtin_op_data.h"/>
+                <file name="c_api_types.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/core/c/c_api_types.h"/>
+                <file name="common.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/core/c/common.h"/>
+              </folder>
+              <file name="macros.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/core/macros.h"/>
+            </folder>
+            <folder name="kernels">
+              <folder name="internal">
+                <folder name="optimized">
+                  <file name="neon_check.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/optimized/neon_check.h"/>
+                </folder>
+                <folder name="reference">
+                  <folder name="integer_ops">
+                    <file name="add.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/add.h"/>
+                    <file name="conv.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/conv.h"/>
+                    <file name="depthwise_conv.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/depthwise_conv.h"/>
+                    <file name="fully_connected.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/fully_connected.h"/>
+                    <file name="l2normalization.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/l2normalization.h"/>
+                    <file name="logistic.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/logistic.h"/>
+                    <file name="mean.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/mean.h"/>
+                    <file name="mul.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/mul.h"/>
+                    <file name="pooling.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/pooling.h"/>
+                    <file name="tanh.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/tanh.h"/>
+                    <file name="transpose_conv.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/integer_ops/transpose_conv.h"/>
+                  </folder>
+                  <file name="add.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/add.h"/>
+                  <file name="add_n.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/add_n.h"/>
+                  <file name="arg_min_max.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/arg_min_max.h"/>
+                  <file name="batch_matmul.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/batch_matmul.h"/>
+                  <file name="batch_to_space_nd.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/batch_to_space_nd.h"/>
+                  <file name="binary_function.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/binary_function.h"/>
+                  <file name="broadcast_args.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/broadcast_args.h"/>
+                  <file name="broadcast_to.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/broadcast_to.h"/>
+                  <file name="ceil.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/ceil.h"/>
+                  <file name="comparisons.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/comparisons.h"/>
+                  <file name="concatenation.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/concatenation.h"/>
+                  <file name="conv.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/conv.h"/>
+                  <file name="cumsum.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/cumsum.h"/>
+                  <file name="depth_to_space.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/depth_to_space.h"/>
+                  <file name="depthwiseconv_float.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/depthwiseconv_float.h"/>
+                  <file name="depthwiseconv_uint8.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/depthwiseconv_uint8.h"/>
+                  <file name="dequantize.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/dequantize.h"/>
+                  <file name="div.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/div.h"/>
+                  <file name="elu.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/elu.h"/>
+                  <file name="exp.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/exp.h"/>
+                  <file name="fill.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/fill.h"/>
+                  <file name="floor.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/floor.h"/>
+                  <file name="floor_div.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/floor_div.h"/>
+                  <file name="floor_mod.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/floor_mod.h"/>
+                  <file name="fully_connected.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/fully_connected.h"/>
+                  <file name="hard_swish.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/hard_swish.h"/>
+                  <file name="l2normalization.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/l2normalization.h"/>
+                  <file name="leaky_relu.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/leaky_relu.h"/>
+                  <file name="log_softmax.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/log_softmax.h"/>
+                  <file name="logistic.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/logistic.h"/>
+                  <file name="lstm_cell.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/lstm_cell.h"/>
+                  <file name="maximum_minimum.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/maximum_minimum.h"/>
+                  <file name="mul.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/mul.h"/>
+                  <file name="neg.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/neg.h"/>
+                  <file name="pad.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/pad.h"/>
+                  <file name="pooling.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/pooling.h"/>
+                  <file name="portable_tensor_utils.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/portable_tensor_utils.h"/>
+                  <file name="portable_tensor_utils_impl.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/portable_tensor_utils_impl.h"/>
+                  <file name="prelu.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/prelu.h"/>
+                  <file name="process_broadcast_shapes.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/process_broadcast_shapes.h"/>
+                  <file name="quantize.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/quantize.h"/>
+                  <file name="reduce.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/reduce.h"/>
+                  <file name="requantize.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/requantize.h"/>
+                  <file name="resize_bilinear.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/resize_bilinear.h"/>
+                  <file name="resize_nearest_neighbor.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/resize_nearest_neighbor.h"/>
+                  <file name="round.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/round.h"/>
+                  <file name="select.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/select.h"/>
+                  <file name="slice.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/slice.h"/>
+                  <file name="softmax.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/softmax.h"/>
+                  <file name="space_to_batch_nd.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/space_to_batch_nd.h"/>
+                  <file name="space_to_depth.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/space_to_depth.h"/>
+                  <file name="strided_slice.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/strided_slice.h"/>
+                  <file name="sub.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/sub.h"/>
+                  <file name="tanh.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/tanh.h"/>
+                  <file name="transpose.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/transpose.h"/>
+                  <file name="transpose_conv.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/reference/transpose_conv.h"/>
+                </folder>
+                <file name="common.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/common.h"/>
+                <file name="compatibility.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/compatibility.h"/>
+                <file name="cppmath.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/cppmath.h"/>
+                <file name="max.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/max.h"/>
+                <file name="min.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/min.h"/>
+                <file name="portable_tensor.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/portable_tensor.h"/>
+                <file name="portable_tensor_utils.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/portable_tensor_utils.h"/>
+                <file name="quantization_util.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/quantization_util.h"/>
+                <file name="runtime_shape.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/runtime_shape.h"/>
+                <file name="strided_slice_logic.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/strided_slice_logic.h"/>
+                <file name="tensor_ctypes.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/tensor_ctypes.h"/>
+                <file name="types.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/internal/types.h"/>
+              </folder>
+              <file name="kernel_util.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/kernel_util.h"/>
+              <file name="op_macros.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/op_macros.h"/>
+              <file name="padding.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/kernels/padding.h"/>
+            </folder>
+            <folder name="micro">
+              <folder name="arena_allocator">
+                <file name="ibuffer_allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/arena_allocator/ibuffer_allocator.h"/>
+                <file name="non_persistent_arena_buffer_allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/arena_allocator/non_persistent_arena_buffer_allocator.h"/>
+                <file name="persistent_arena_buffer_allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/arena_allocator/persistent_arena_buffer_allocator.h"/>
+                <file name="recording_single_arena_buffer_allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/arena_allocator/recording_single_arena_buffer_allocator.h"/>
+                <file name="single_arena_buffer_allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/arena_allocator/single_arena_buffer_allocator.h"/>
+              </folder>
+              <folder name="kernels">
+                <folder name="cmsis_nn">
+                  <file name="softmax.cc" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/cmsis_nn/softmax.cc"/>
+                  <file name="svdf.cc" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/cmsis_nn/svdf.cc"/>
+                  <file name="unidirectional_sequence_lstm.cc" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/cmsis_nn/unidirectional_sequence_lstm.cc"/>
+                </folder>
+                <file name="activation_utils.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/activation_utils.h"/>
+                <file name="activations.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/activations.h"/>
+                <file name="add.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/add.h"/>
+                <file name="circular_buffer.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/circular_buffer.h"/>
+                <file name="circular_buffer_flexbuffers_generated_data.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/circular_buffer_flexbuffers_generated_data.h"/>
+                <file name="conv.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/conv.h"/>
+                <file name="conv_test.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/conv_test.h"/>
+                <file name="depthwise_conv.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/depthwise_conv.h"/>
+                <file name="dequantize.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/dequantize.h"/>
+                <file name="detection_postprocess_flexbuffers_generated_data.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/detection_postprocess_flexbuffers_generated_data.h"/>
+                <file name="ethosu.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/ethosu.h"/>
+                <file name="fully_connected.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/fully_connected.h"/>
+                <file name="hard_swish.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/hard_swish.h"/>
+                <file name="kernel_runner.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/kernel_runner.h"/>
+                <file name="kernel_util.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/kernel_util.h"/>
+                <file name="leaky_relu.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/leaky_relu.h"/>
+                <file name="logical.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/logical.h"/>
+                <file name="logistic.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/logistic.h"/>
+                <file name="lstm_eval.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/lstm_eval.h"/>
+                <file name="lstm_eval_test.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/lstm_eval_test.h"/>
+                <file name="lstm_shared.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/lstm_shared.h"/>
+                <file name="micro_ops.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/micro_ops.h"/>
+                <file name="micro_tensor_utils.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/micro_tensor_utils.h"/>
+                <file name="mul.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/mul.h"/>
+                <file name="pad.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/pad.h"/>
+                <file name="pooling.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/pooling.h"/>
+                <file name="prelu.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/prelu.h"/>
+                <file name="quantize.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/quantize.h"/>
+                <file name="reduce.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/reduce.h"/>
+                <file name="softmax.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/softmax.h"/>
+                <file name="sub.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/sub.h"/>
+                <file name="svdf.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/svdf.h"/>
+                <file name="unidirectional_sequence_lstm.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/kernels/unidirectional_sequence_lstm.h"/>
+              </folder>
+              <folder name="memory_planner">
+                <file name="greedy_memory_planner.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/memory_planner/greedy_memory_planner.h"/>
+                <file name="linear_memory_planner.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/memory_planner/linear_memory_planner.h"/>
+                <file name="memory_plan_struct.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/memory_planner/memory_plan_struct.h"/>
+                <file name="micro_memory_planner.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/memory_planner/micro_memory_planner.h"/>
+                <file name="non_persistent_buffer_planner_shim.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/memory_planner/non_persistent_buffer_planner_shim.h"/>
+              </folder>
+              <folder name="tflite_bridge">
+                <file name="flatbuffer_conversions_bridge.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/tflite_bridge/flatbuffer_conversions_bridge.h"/>
+                <file name="micro_error_reporter.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/tflite_bridge/micro_error_reporter.h"/>
+              </folder>
+              <file name="compatibility.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/compatibility.h"/>
+              <file name="debug_log.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/debug_log.h"/>
+              <file name="fake_micro_context.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/fake_micro_context.h"/>
+              <file name="flatbuffer_utils.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/flatbuffer_utils.h"/>
+              <file name="memory_helpers.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/memory_helpers.h"/>
+              <file name="micro_allocation_info.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_allocation_info.h"/>
+              <file name="micro_allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_allocator.h"/>
+              <file name="micro_arena_constants.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_arena_constants.h"/>
+              <file name="micro_common.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_common.h"/>
+              <file name="micro_context.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_context.h"/>
+              <file name="micro_graph.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_graph.h"/>
+              <file name="micro_interpreter.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_interpreter.h"/>
+              <file name="micro_log.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_log.h"/>
+              <file name="micro_mutable_op_resolver.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_mutable_op_resolver.h"/>
+              <file name="micro_op_resolver.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_op_resolver.h"/>
+              <file name="micro_profiler.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_profiler.h"/>
+              <file name="micro_profiler_interface.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_profiler_interface.h"/>
+              <file name="micro_resource_variable.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_resource_variable.h"/>
+              <file name="micro_string.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_string.h"/>
+              <file name="micro_time.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_time.h"/>
+              <file name="micro_utils.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/micro_utils.h"/>
+              <file name="mock_micro_graph.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/mock_micro_graph.h"/>
+              <file name="recording_micro_allocator.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/recording_micro_allocator.h"/>
+              <file name="recording_micro_interpreter.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/recording_micro_interpreter.h"/>
+              <file name="system_setup.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/system_setup.h"/>
+              <file name="test_helper_custom_ops.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/test_helper_custom_ops.h"/>
+              <file name="test_helpers.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/micro/test_helpers.h"/>
+            </folder>
+            <folder name="schema">
+              <file name="schema_generated.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/schema/schema_generated.h"/>
+              <file name="schema_utils.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/schema/schema_utils.h"/>
+            </folder>
+            <file name="builtin_op_data.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/builtin_op_data.h"/>
+            <file name="builtin_ops.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/builtin_ops.h"/>
+            <file name="context_util.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/context_util.h"/>
+            <file name="portable_type_to_tflitetype.h" uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro/tensorflow/lite/portable_type_to_tflitetype.h"/>
+          </folder>
+        </folder>
+      </folder>
+    </folder>
+    <folder name="lib">
+      <folder name="gcc">
+        <folder name="cortex-m4">
+          <file name="libtflm.a" uri="studio:/sdk/extension/aiml-extension/lib/gcc/cortex-m4/libtflm.a"/>
+        </folder>
+      </folder>
+    </folder>
+  </folder>
+  <folder name="wiseconnect3_sdk_3.5.2">
+    <folder name="components">
+      <folder name="device">
+        <folder name="silabs">
+          <folder name="si91x">
+            <folder name="mcu">
+              <folder name="core">
+                <folder name="chip">
+                  <folder name="src">
+                    <folder name="iPMU_prog">
+                      <folder name="iPMU_dotc">
+                        <file name="rsi_system_config_917.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/src/iPMU_prog/iPMU_dotc/rsi_system_config_917.c"/>
+                        <file name="ipmu_apis.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/src/iPMU_prog/iPMU_dotc/ipmu_apis.c"/>
+                      </folder>
+                    </folder>
+                    <file name="system_si91x.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/src/system_si91x.c"/>
+                    <file name="startup_si91x.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/src/startup_si91x.c"/>
+                    <file name="rsi_ps_ram_func.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/src/rsi_ps_ram_func.c"/>
+                    <file name="rsi_deepsleep_soc.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/src/rsi_deepsleep_soc.c"/>
+                  </folder>
+                  <folder name="inc">
+                    <file name="rsi_error.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/rsi_error.h"/>
+                    <file name="base_types.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/base_types.h"/>
+                    <file name="data_types.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/data_types.h"/>
+                    <file name="rsi_ccp_common.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/rsi_ccp_common.h"/>
+                    <file name="rsi_ps_ram_func.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/rsi_ps_ram_func.h"/>
+                    <file name="rsi_system_config.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/rsi_system_config.h"/>
+                    <file name="em_device.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/em_device.h"/>
+                    <file name="em_common.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/em_common.h"/>
+                    <file name="em_assert.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/em_assert.h"/>
+                    <file name="rsi_ps_config.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/rsi_ps_config.h"/>
+                    <file name="system_si91x.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/system_si91x.h"/>
+                    <file name="si91x_device.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/si91x_device.h"/>
+                    <file name="si91x_mvp.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc/si91x_mvp.h"/>
+                  </folder>
+                </folder>
+                <folder name="common">
+                  <folder name="inc">
+                    <file name="sl_si91x_os.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/common/inc/sl_si91x_os.h"/>
+                    <file name="rsi_debug.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/common/inc/rsi_debug.h"/>
+                    <file name="syscalls.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/common/inc/syscalls.h"/>
+                  </folder>
+                  <folder name="src">
+                    <file name="rsi_debug.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/common/src/rsi_debug.c"/>
+                    <file name="sl_si91x_stack_object_declare.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/common/src/sl_si91x_stack_object_declare.c"/>
+                    <file name="syscalls.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/common/src/syscalls.c"/>
+                  </folder>
+                </folder>
+                <folder name="config">
+                  <folder name="src">
+                    <file name="rsi_nvic_priorities_config.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/config/src/rsi_nvic_priorities_config.c"/>
+                  </folder>
+                  <file name="rsi_ccp_user_config.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/config/rsi_ccp_user_config.h"/>
+                  <file name="rsi_nvic_priorities_config.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/config/rsi_nvic_priorities_config.h"/>
+                </folder>
+              </folder>
+              <folder name="drivers">
+                <folder name="cmsis_driver">
+                  <folder name="CMSIS">
+                    <folder name="Driver">
+                      <folder name="Include">
+                        <file name="Driver_Common.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/CMSIS/Driver/Include/Driver_Common.h"/>
+                        <file name="Driver_Flash.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/CMSIS/Driver/Include/Driver_Flash.h"/>
+                        <file name="Driver_I2C.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/CMSIS/Driver/Include/Driver_I2C.h"/>
+                        <file name="Driver_SAI.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/CMSIS/Driver/Include/Driver_SAI.h"/>
+                        <file name="Driver_SPI.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/CMSIS/Driver/Include/Driver_SPI.h"/>
+                        <file name="Driver_USART.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/CMSIS/Driver/Include/Driver_USART.h"/>
+                      </folder>
+                    </folder>
+                  </folder>
+                  <file name="Driver_Common.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/Driver_Common.h"/>
+                  <file name="GSPI.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/GSPI.h"/>
+                  <file name="I2C.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/I2C.h"/>
+                  <file name="SAI.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/SAI.h"/>
+                  <file name="SPI.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/SPI.h"/>
+                  <file name="UDMA.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/UDMA.h"/>
+                  <file name="USART.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/USART.h"/>
+                  <file name="SPI.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/SPI.c"/>
+                  <file name="UDMA.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/UDMA.c"/>
+                  <file name="USART.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/USART.c"/>
+                </folder>
+                <folder name="unified_api">
+                  <folder name="src">
+                    <file name="sl_mvp_hal_si91x.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/src/sl_mvp_hal_si91x.c"/>
+                    <file name="sl_si91x_adc.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/src/sl_si91x_adc.c"/>
+                    <file name="sl_si91x_bjt_temperature_sensor.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/src/sl_si91x_bjt_temperature_sensor.c"/>
+                    <file name="sl_si91x_dma.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/src/sl_si91x_dma.c"/>
+                    <file name="sl_si91x_gpdma.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/src/sl_si91x_gpdma.c"/>
+                    <file name="sl_si91x_driver_gpio.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/src/sl_si91x_driver_gpio.c"/>
+                    <file name="sl_si91x_ssi.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/src/sl_si91x_ssi.c"/>
+                  </folder>
+                  <folder name="inc">
+                    <file name="sl_mvp_hal.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc/sl_mvp_hal.h"/>
+                    <file name="sl_si91x_adc.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc/sl_si91x_adc.h"/>
+                    <file name="sl_si91x_bjt_temperature_sensor.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc/sl_si91x_bjt_temperature_sensor.h"/>
+                    <file name="sl_si91x_dma.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc/sl_si91x_dma.h"/>
+                    <file name="sl_si91x_gpdma.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc/sl_si91x_gpdma.h"/>
+                    <file name="sl_si91x_driver_gpio.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc/sl_si91x_driver_gpio.h"/>
+                    <file name="sl_driver_gpio.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc/sl_driver_gpio.h"/>
+                    <file name="sl_si91x_ssi.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc/sl_si91x_ssi.h"/>
+                  </folder>
+                </folder>
+                <folder name="service">
+                  <folder name="iostream">
+                    <folder name="src">
+                      <file name="sl_si91x_iostream_rtt.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/iostream/src/sl_si91x_iostream_rtt.c"/>
+                    </folder>
+                    <folder name="inc">
+                      <file name="sl_si91x_iostream_rtt.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/iostream/inc/sl_si91x_iostream_rtt.h"/>
+                    </folder>
+                  </folder>
+                  <folder name="clock_manager">
+                    <folder name="src">
+                      <file name="sl_si91x_clock_manager.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/clock_manager/src/sl_si91x_clock_manager.c"/>
+                    </folder>
+                    <folder name="inc">
+                      <file name="sl_si91x_clock_manager.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/clock_manager/inc/sl_si91x_clock_manager.h"/>
+                    </folder>
+                  </folder>
+                  <folder name="sleeptimer">
+                    <folder name="src">
+                      <file name="sl_sleeptimer_hal_si91x_sysrtc.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/sleeptimer/src/sl_sleeptimer_hal_si91x_sysrtc.c"/>
+                    </folder>
+                    <folder name="inc">
+                      <file name="sli_sleeptimer_hal.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/sleeptimer/inc/sli_sleeptimer_hal.h"/>
+                    </folder>
+                  </folder>
+                </folder>
+                <folder name="rom_driver">
+                  <folder name="inc">
+                    <file name="rsi_rom_clks.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_clks.h"/>
+                    <file name="rsi_rom_crc.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_crc.h"/>
+                    <file name="rsi_rom_egpio.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_egpio.h"/>
+                    <file name="rsi_rom_gpdma.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_gpdma.h"/>
+                    <file name="rsi_packing.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_packing.h"/>
+                    <file name="rsi_rom_table_si91x.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_table_si91x.h"/>
+                    <file name="rsi_rom_table_RS1xxxx.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_table_RS1xxxx.h"/>
+                    <file name="rsi_rom_udma.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_udma.h"/>
+                    <file name="rsi_rom_udma_wrapper.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_udma_wrapper.h"/>
+                    <file name="rsi_rom_ulpss_clk.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc/rsi_rom_ulpss_clk.h"/>
+                  </folder>
+                </folder>
+                <folder name="peripheral_drivers">
+                  <folder name="src">
+                    <file name="rsi_adc.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_adc.c"/>
+                    <file name="aux_reference_volt_config.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/aux_reference_volt_config.c"/>
+                    <file name="clock_update.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/clock_update.c"/>
+                    <file name="rsi_crc.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_crc.c"/>
+                    <file name="rsi_dac.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_dac.c"/>
+                    <file name="rsi_egpio.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_egpio.c"/>
+                    <file name="rsi_gpdma.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_gpdma.c"/>
+                    <file name="rsi_opamp.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_opamp.c"/>
+                    <file name="rsi_spi.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_spi.c"/>
+                    <file name="rsi_sysrtc.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_sysrtc.c"/>
+                    <file name="rsi_udma.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_udma.c"/>
+                    <file name="rsi_udma_wrapper.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_udma_wrapper.c"/>
+                    <file name="rsi_usart.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/src/rsi_usart.c"/>
+                  </folder>
+                  <folder name="inc">
+                    <file name="rsi_adc.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_adc.h"/>
+                    <file name="aux_reference_volt_config.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/aux_reference_volt_config.h"/>
+                    <file name="clock_update.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/clock_update.h"/>
+                    <file name="rsi_crc.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_crc.h"/>
+                    <file name="rsi_dac.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_dac.h"/>
+                    <file name="rsi_egpio.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_egpio.h"/>
+                    <file name="rsi_gpdma.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_gpdma.h"/>
+                    <file name="rsi_comparator.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_comparator.h"/>
+                    <file name="rsi_ct.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_ct.h"/>
+                    <file name="rsi_efuse.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_efuse.h"/>
+                    <file name="rsi_gspi.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_gspi.h"/>
+                    <file name="rsi_i2c.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_i2c.h"/>
+                    <file name="rsi_i2s.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_i2s.h"/>
+                    <file name="rsi_opamp.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_opamp.h"/>
+                    <file name="rsi_pwm.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_pwm.h"/>
+                    <file name="rsi_qei.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_qei.h"/>
+                    <file name="rsi_qspi.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_qspi.h"/>
+                    <file name="rsi_qspi_proto.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_qspi_proto.h"/>
+                    <file name="rsi_rng.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_rng.h"/>
+                    <file name="rsi_rpdma.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_rpdma.h"/>
+                    <file name="rsi_sio.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_sio.h"/>
+                    <file name="rsi_spi.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_spi.h"/>
+                    <file name="rsi_sspi.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_sspi.h"/>
+                    <file name="rsi_sysrtc.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_sysrtc.h"/>
+                    <file name="rsi_sysrtc_headers.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_sysrtc_headers.h"/>
+                    <file name="rsi_timers.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_timers.h"/>
+                    <file name="rsi_udma.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_udma.h"/>
+                    <file name="rsi_udma_wrapper.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_udma_wrapper.h"/>
+                    <file name="rsi_usart.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/rsi_usart.h"/>
+                    <file name="sl_si91x_m4_ps.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc/sl_si91x_m4_ps.h"/>
+                  </folder>
+                </folder>
+                <folder name="unified_peripheral_drivers">
+                  <folder name="src">
+                    <file name="sl_si91x_peripheral_gpio.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_peripheral_drivers/src/sl_si91x_peripheral_gpio.c"/>
+                  </folder>
+                  <folder name="inc">
+                    <file name="sl_si91x_peripheral_gpio.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_peripheral_drivers/inc/sl_si91x_peripheral_gpio.h"/>
+                    <file name="sl_si91x_gpio.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_peripheral_drivers/inc/sl_si91x_gpio.h"/>
+                    <file name="sl_si91x_gpio_common.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_peripheral_drivers/inc/sl_si91x_gpio_common.h"/>
+                  </folder>
+                </folder>
+                <folder name="hardware_drivers">
+                  <folder name="icm40627">
+                    <folder name="src">
+                      <file name="sl_si91x_icm40627.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/hardware_drivers/icm40627/src/sl_si91x_icm40627.c"/>
+                    </folder>
+                    <folder name="inc">
+                      <file name="sl_si91x_icm40627.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/hardware_drivers/icm40627/inc/sl_si91x_icm40627.h"/>
+                    </folder>
+                  </folder>
+                  <folder name="rgb_led">
+                    <folder name="src">
+                      <file name="sl_si91x_rgb_led.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/hardware_drivers/rgb_led/src/sl_si91x_rgb_led.c"/>
+                    </folder>
+                    <folder name="inc">
+                      <file name="sl_si91x_rgb_led.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/hardware_drivers/rgb_led/inc/sl_si91x_rgb_led.h"/>
+                    </folder>
+                  </folder>
+                </folder>
+                <folder name="systemlevel">
+                  <folder name="src">
+                    <file name="rsi_bod.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/src/rsi_bod.c"/>
+                    <file name="rsi_ipmu.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/src/rsi_ipmu.c"/>
+                    <file name="rsi_pll.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/src/rsi_pll.c"/>
+                    <file name="rsi_rtc.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/src/rsi_rtc.c"/>
+                    <file name="rsi_temp_sensor.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/src/rsi_temp_sensor.c"/>
+                    <file name="rsi_time_period.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/src/rsi_time_period.c"/>
+                    <file name="rsi_ulpss_clk.c" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/src/rsi_ulpss_clk.c"/>
+                  </folder>
+                  <folder name="inc">
+                    <file name="rsi_bod.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_bod.h"/>
+                    <file name="rsi_ds_timer.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_ds_timer.h"/>
+                    <file name="rsi_ipmu.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_ipmu.h"/>
+                    <file name="rsi_pll.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_pll.h"/>
+                    <file name="rsi_pmu.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_pmu.h"/>
+                    <file name="rsi_power_save.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_power_save.h"/>
+                    <file name="rsi_processor_sensor.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_processor_sensor.h"/>
+                    <file name="rsi_reg_spi.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_reg_spi.h"/>
+                    <file name="rsi_retention.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_retention.h"/>
+                    <file name="rsi_rtc.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_rtc.h"/>
+                    <file name="rsi_temp_sensor.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_temp_sensor.h"/>
+                    <file name="rsi_time_period.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_time_period.h"/>
+                    <file name="rsi_ulpss_clk.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_ulpss_clk.h"/>
+                    <file name="rsi_wwdt.h" uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc/rsi_wwdt.h"/>
+                  </folder>
+                </folder>
+              </folder>
+            </folder>
+          </folder>
+        </folder>
+      </folder>
+      <folder name="board">
+        <folder name="silabs">
+          <folder name="src">
+            <file name="rsi_board.c" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/src/rsi_board.c"/>
+          </folder>
+          <folder name="inc">
+            <file name="rsi_board.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/rsi_board.h"/>
+            <file name="rsi_board_configuration.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/rsi_board_configuration.h"/>
+            <file name="sl_i2c_board.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/sl_i2c_board.h"/>
+            <file name="sl_pwm_board.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/sl_pwm_board.h"/>
+            <file name="sl_sio_board.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/sl_sio_board.h"/>
+            <file name="sl_sysrtc_board.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/sl_sysrtc_board.h"/>
+            <file name="sl_qei_board.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/sl_qei_board.h"/>
+            <file name="sl_rs485_board.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/sl_rs485_board.h"/>
+            <file name="sl_opamp_board.h" uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc/sl_opamp_board.h"/>
+          </folder>
+        </folder>
+      </folder>
+    </folder>
+  </folder>
+  <folder name="simplicity_sdk_2025.6.3">
+    <folder name="platform">
+      <folder name="common">
+        <folder name="inc">
+          <file name="sl_atomic.h" uri="studio:/sdk/platform/common/inc/sl_atomic.h"/>
+          <file name="sl_code_classification.h" uri="studio:/sdk/platform/common/inc/sl_code_classification.h"/>
+          <file name="sli_code_classification.h" uri="studio:/sdk/platform/common/inc/sli_code_classification.h"/>
+          <file name="sl_enum.h" uri="studio:/sdk/platform/common/inc/sl_enum.h"/>
+          <file name="sl_assert.h" uri="studio:/sdk/platform/common/inc/sl_assert.h"/>
+          <file name="sl_common.h" uri="studio:/sdk/platform/common/inc/sl_common.h"/>
+          <file name="sl_compiler.h" uri="studio:/sdk/platform/common/inc/sl_compiler.h"/>
+          <file name="sl_core.h" uri="studio:/sdk/platform/common/inc/sl_core.h"/>
+          <file name="sl_slist.h" uri="studio:/sdk/platform/common/inc/sl_slist.h"/>
+          <file name="sl_status.h" uri="studio:/sdk/platform/common/inc/sl_status.h"/>
+        </folder>
+        <folder name="src">
+          <file name="sl_assert.c" uri="studio:/sdk/platform/common/src/sl_assert.c"/>
+          <file name="sl_core_cortexm.c" uri="studio:/sdk/platform/common/src/sl_core_cortexm.c"/>
+          <file name="sl_syscalls.c" uri="studio:/sdk/platform/common/src/sl_syscalls.c"/>
+          <file name="sl_slist.c" uri="studio:/sdk/platform/common/src/sl_slist.c"/>
+        </folder>
+      </folder>
+      <folder name="bootloader">
+        <folder name="gpio">
+          <folder name="gpio-activation">
+            <file name="btl_gpio_activation.h" uri="studio:/sdk/platform/bootloader/gpio/gpio-activation/btl_gpio_activation.h"/>
+          </folder>
+        </folder>
+      </folder>
+      <folder name="CMSIS">
+        <folder name="Core">
+          <folder name="Include">
+            <file name="cmsis_compiler.h" uri="studio:/sdk/platform/CMSIS/Core/Include/cmsis_compiler.h"/>
+            <file name="cmsis_version.h" uri="studio:/sdk/platform/CMSIS/Core/Include/cmsis_version.h"/>
+            <file name="tz_context.h" uri="studio:/sdk/platform/CMSIS/Core/Include/tz_context.h"/>
+            <file name="cmsis_gcc.h" uri="studio:/sdk/platform/CMSIS/Core/Include/cmsis_gcc.h"/>
+            <file name="core_cm4.h" uri="studio:/sdk/platform/CMSIS/Core/Include/core_cm4.h"/>
+            <file name="mpu_armv7.h" uri="studio:/sdk/platform/CMSIS/Core/Include/mpu_armv7.h"/>
+          </folder>
+        </folder>
+      </folder>
+      <folder name="compute">
+        <folder name="util">
+          <folder name="src">
+            <file name="sl_compute_util.c" uri="studio:/sdk/platform/compute/util/src/sl_compute_util.c"/>
+          </folder>
+          <folder name="inc">
+            <file name="sl_compute_util.h" uri="studio:/sdk/platform/compute/util/inc/sl_compute_util.h"/>
+          </folder>
+        </folder>
+        <folder name="driver">
+          <folder name="mvp">
+            <folder name="src">
+              <file name="sl_mvp.c" uri="studio:/sdk/platform/compute/driver/mvp/src/sl_mvp.c"/>
+              <file name="sl_mvp_program_area.c" uri="studio:/sdk/platform/compute/driver/mvp/src/sl_mvp_program_area.c"/>
+              <file name="sl_mvp_util.c" uri="studio:/sdk/platform/compute/driver/mvp/src/sl_mvp_util.c"/>
+            </folder>
+            <folder name="inc">
+              <file name="sl_mvp.h" uri="studio:/sdk/platform/compute/driver/mvp/inc/sl_mvp.h"/>
+              <file name="sl_mvp_program_area.h" uri="studio:/sdk/platform/compute/driver/mvp/inc/sl_mvp_program_area.h"/>
+              <file name="sl_mvp_types.h" uri="studio:/sdk/platform/compute/driver/mvp/inc/sl_mvp_types.h"/>
+              <file name="sl_mvp_util.h" uri="studio:/sdk/platform/compute/driver/mvp/inc/sl_mvp_util.h"/>
+              <file name="sl_mvp_hal.h" uri="studio:/sdk/platform/compute/driver/mvp/inc/sl_mvp_hal.h"/>
+            </folder>
+          </folder>
+        </folder>
+        <folder name="math">
+          <folder name="src">
+            <file name="sl_math_matrix.c" uri="studio:/sdk/platform/compute/math/src/sl_math_matrix.c"/>
+          </folder>
+          <folder name="inc">
+            <file name="sl_math_matrix.h" uri="studio:/sdk/platform/compute/math/inc/sl_math_matrix.h"/>
+            <file name="sl_math_types.h" uri="studio:/sdk/platform/compute/math/inc/sl_math_types.h"/>
+          </folder>
+          <folder name="mvp">
+            <folder name="src">
+              <file name="sl_math_mvp_util.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_util.c"/>
+              <file name="sl_math_mvp_complex_matrix_mult.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_complex_matrix_mult.c"/>
+              <file name="sl_math_mvp_complex_vector_conjugate.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_complex_vector_conjugate.c"/>
+              <file name="sl_math_mvp_complex_vector_dot_product.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_complex_vector_dot_product.c"/>
+              <file name="sl_math_mvp_complex_vector_mult.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_complex_vector_mult.c"/>
+              <file name="sl_math_mvp_complex_vector_magnitude_squared.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_complex_vector_magnitude_squared.c"/>
+              <file name="sl_math_mvp_matrix_add.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_matrix_add.c"/>
+              <file name="sl_math_mvp_matrix_sub.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_matrix_sub.c"/>
+              <file name="sl_math_mvp_matrix_mult.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_matrix_mult.c"/>
+              <file name="sl_math_mvp_matrix_vector_mult.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_matrix_vector_mult.c"/>
+              <file name="sl_math_mvp_matrix_scale.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_matrix_scale.c"/>
+              <file name="sl_math_mvp_matrix_transpose.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_matrix_transpose.c"/>
+              <file name="sl_math_mvp_vector_abs.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_abs.c"/>
+              <file name="sl_math_mvp_vector_add.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_add.c"/>
+              <file name="sl_math_mvp_vector_clamp.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_clamp.c"/>
+              <file name="sl_math_mvp_vector_clip.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_clip.c"/>
+              <file name="sl_math_mvp_vector_copy.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_copy.c"/>
+              <file name="sl_math_mvp_vector_dot_product.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_dot_product.c"/>
+              <file name="sl_math_mvp_vector_fill.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_fill.c"/>
+              <file name="sl_math_mvp_vector_mult.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_mult.c"/>
+              <file name="sl_math_mvp_vector_negate.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_negate.c"/>
+              <file name="sl_math_mvp_vector_offset.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_offset.c"/>
+              <file name="sl_math_mvp_vector_scale.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_scale.c"/>
+              <file name="sl_math_mvp_vector_sub.c" uri="studio:/sdk/platform/compute/math/mvp/src/sl_math_mvp_vector_sub.c"/>
+            </folder>
+            <folder name="inc">
+              <file name="sl_math_mvp.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp.h"/>
+              <file name="sl_math_mvp_util.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_util.h"/>
+              <file name="sl_math_mvp_complex_matrix_mult.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_complex_matrix_mult.h"/>
+              <file name="sl_math_mvp_complex_vector_conjugate.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_complex_vector_conjugate.h"/>
+              <file name="sl_math_mvp_complex_vector_dot_product.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_complex_vector_dot_product.h"/>
+              <file name="sl_math_mvp_complex_vector_mult.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_complex_vector_mult.h"/>
+              <file name="sl_math_mvp_complex_vector_magnitude_squared.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_complex_vector_magnitude_squared.h"/>
+              <file name="sl_math_mvp_matrix_add.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_matrix_add.h"/>
+              <file name="sl_math_mvp_matrix_sub.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_matrix_sub.h"/>
+              <file name="sl_math_mvp_matrix_mult.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_matrix_mult.h"/>
+              <file name="sl_math_mvp_matrix_vector_mult.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_matrix_vector_mult.h"/>
+              <file name="sl_math_mvp_matrix_scale.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_matrix_scale.h"/>
+              <file name="sl_math_mvp_matrix_transpose.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_matrix_transpose.h"/>
+              <file name="sl_math_mvp_vector_abs.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_abs.h"/>
+              <file name="sl_math_mvp_vector_add.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_add.h"/>
+              <file name="sl_math_mvp_vector_clamp.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_clamp.h"/>
+              <file name="sl_math_mvp_vector_clip.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_clip.h"/>
+              <file name="sl_math_mvp_vector_copy.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_copy.h"/>
+              <file name="sl_math_mvp_vector_dot_product.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_dot_product.h"/>
+              <file name="sl_math_mvp_vector_fill.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_fill.h"/>
+              <file name="sl_math_mvp_vector_mult.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_mult.h"/>
+              <file name="sl_math_mvp_vector_negate.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_negate.h"/>
+              <file name="sl_math_mvp_vector_offset.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_offset.h"/>
+              <file name="sl_math_mvp_vector_scale.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_scale.h"/>
+              <file name="sl_math_mvp_vector_sub.h" uri="studio:/sdk/platform/compute/math/mvp/inc/sl_math_mvp_vector_sub.h"/>
+            </folder>
+          </folder>
+        </folder>
+        <folder name="nn">
+          <folder name="mvp">
+            <folder name="src">
+              <file name="sl_mvp_ml_add.c" uri="studio:/sdk/platform/compute/nn/mvp/src/sl_mvp_ml_add.c"/>
+              <file name="sl_mvp_ml_conv2d.c" uri="studio:/sdk/platform/compute/nn/mvp/src/sl_mvp_ml_conv2d.c"/>
+              <file name="sl_mvp_ml_depthwise_conv2d.c" uri="studio:/sdk/platform/compute/nn/mvp/src/sl_mvp_ml_depthwise_conv2d.c"/>
+              <file name="sl_mvp_ml_fully_connected.c" uri="studio:/sdk/platform/compute/nn/mvp/src/sl_mvp_ml_fully_connected.c"/>
+              <file name="sl_mvp_ml_mul.c" uri="studio:/sdk/platform/compute/nn/mvp/src/sl_mvp_ml_mul.c"/>
+              <file name="sl_mvp_ml_pooling.c" uri="studio:/sdk/platform/compute/nn/mvp/src/sl_mvp_ml_pooling.c"/>
+              <file name="sl_mvp_ml_transpose_conv2d.c" uri="studio:/sdk/platform/compute/nn/mvp/src/sl_mvp_ml_transpose_conv2d.c"/>
+              <file name="sli_mvp_ml_depthwise_conv2d.cc" uri="studio:/sdk/platform/compute/nn/mvp/src/sli_mvp_ml_depthwise_conv2d.cc"/>
+              <file name="sli_mvp_ml_depthwise_conv2d_opt.c" uri="studio:/sdk/platform/compute/nn/mvp/src/sli_mvp_ml_depthwise_conv2d_opt.c"/>
+            </folder>
+            <folder name="inc">
+              <file name="sl_mvp_ml.h" uri="studio:/sdk/platform/compute/nn/mvp/inc/sl_mvp_ml.h"/>
+              <file name="sl_mvp_ml_add.h" uri="studio:/sdk/platform/compute/nn/mvp/inc/sl_mvp_ml_add.h"/>
+              <file name="sl_mvp_ml_conv2d.h" uri="studio:/sdk/platform/compute/nn/mvp/inc/sl_mvp_ml_conv2d.h"/>
+              <file name="sl_mvp_ml_depthwise_conv2d.h" uri="studio:/sdk/platform/compute/nn/mvp/inc/sl_mvp_ml_depthwise_conv2d.h"/>
+              <file name="sl_mvp_ml_fully_connected.h" uri="studio:/sdk/platform/compute/nn/mvp/inc/sl_mvp_ml_fully_connected.h"/>
+              <file name="sl_mvp_ml_mul.h" uri="studio:/sdk/platform/compute/nn/mvp/inc/sl_mvp_ml_mul.h"/>
+              <file name="sl_mvp_ml_pooling.h" uri="studio:/sdk/platform/compute/nn/mvp/inc/sl_mvp_ml_pooling.h"/>
+              <file name="sl_mvp_ml_transpose_conv2d.h" uri="studio:/sdk/platform/compute/nn/mvp/inc/sl_mvp_ml_transpose_conv2d.h"/>
+            </folder>
+          </folder>
+          <folder name="src">
+            <file name="sl_nn_util.c" uri="studio:/sdk/platform/compute/nn/src/sl_nn_util.c"/>
+          </folder>
+          <folder name="inc">
+            <file name="sl_nn_util.h" uri="studio:/sdk/platform/compute/nn/inc/sl_nn_util.h"/>
+          </folder>
+        </folder>
+      </folder>
+      <folder name="emlib">
+        <folder name="inc">
+          <file name="em_assert.h" uri="studio:/sdk/platform/emlib/inc/em_assert.h"/>
+          <file name="em_bus.h" uri="studio:/sdk/platform/emlib/inc/em_bus.h"/>
+          <file name="em_common.h" uri="studio:/sdk/platform/emlib/inc/em_common.h"/>
+          <file name="em_ramfunc.h" uri="studio:/sdk/platform/emlib/inc/em_ramfunc.h"/>
+          <file name="em_version.h" uri="studio:/sdk/platform/emlib/inc/em_version.h"/>
+        </folder>
+      </folder>
+      <folder name="service">
+        <folder name="iostream">
+          <folder name="src">
+            <file name="sl_iostream.c" uri="studio:/sdk/platform/service/iostream/src/sl_iostream.c"/>
+          </folder>
+          <folder name="inc">
+            <file name="sl_iostream.h" uri="studio:/sdk/platform/service/iostream/inc/sl_iostream.h"/>
+            <file name="sli_iostream.h" uri="studio:/sdk/platform/service/iostream/inc/sli_iostream.h"/>
+          </folder>
+        </folder>
+        <folder name="sl_main">
+          <folder name="src">
+            <file name="sl_main_init.c" uri="studio:/sdk/platform/service/sl_main/src/sl_main_init.c"/>
+            <file name="sl_main_init_memory.c" uri="studio:/sdk/platform/service/sl_main/src/sl_main_init_memory.c"/>
+            <file name="sli_main_init_memory.h" uri="studio:/sdk/platform/service/sl_main/src/sli_main_init_memory.h"/>
+            <file name="sl_main_process_action.c" uri="studio:/sdk/platform/service/sl_main/src/sl_main_process_action.c"/>
+          </folder>
+          <folder name="inc">
+            <file name="sl_main_init.h" uri="studio:/sdk/platform/service/sl_main/inc/sl_main_init.h"/>
+            <file name="sl_main_init_memory.h" uri="studio:/sdk/platform/service/sl_main/inc/sl_main_init_memory.h"/>
+            <file name="sl_main_process_action.h" uri="studio:/sdk/platform/service/sl_main/inc/sl_main_process_action.h"/>
+          </folder>
+        </folder>
+        <folder name="sleeptimer">
+          <folder name="src">
+            <file name="sl_sleeptimer.c" uri="studio:/sdk/platform/service/sleeptimer/src/sl_sleeptimer.c"/>
+            <file name="sli_sleeptimer_hal.h" uri="studio:/sdk/platform/service/sleeptimer/src/sli_sleeptimer_hal.h"/>
+          </folder>
+          <folder name="inc">
+            <file name="sl_sleeptimer.h" uri="studio:/sdk/platform/service/sleeptimer/inc/sl_sleeptimer.h"/>
+            <file name="sli_sleeptimer.h" uri="studio:/sdk/platform/service/sleeptimer/inc/sli_sleeptimer.h"/>
+          </folder>
+        </folder>
+      </folder>
+    </folder>
+    <folder name="util">
+      <folder name="third_party">
+        <folder name="cmsis">
+          <folder name="nn">
+            <folder name="Include">
+              <folder name="Internal">
+                <file name="arm_nn_compiler.h" uri="studio:/sdk/util/third_party/cmsis/nn/Include/Internal/arm_nn_compiler.h"/>
+              </folder>
+              <file name="arm_nn_math_types.h" uri="studio:/sdk/util/third_party/cmsis/nn/Include/arm_nn_math_types.h"/>
+              <file name="arm_nn_tables.h" uri="studio:/sdk/util/third_party/cmsis/nn/Include/arm_nn_tables.h"/>
+              <file name="arm_nn_types.h" uri="studio:/sdk/util/third_party/cmsis/nn/Include/arm_nn_types.h"/>
+              <file name="arm_nnfunctions.h" uri="studio:/sdk/util/third_party/cmsis/nn/Include/arm_nnfunctions.h"/>
+              <file name="arm_nnsupportfunctions.h" uri="studio:/sdk/util/third_party/cmsis/nn/Include/arm_nnsupportfunctions.h"/>
+            </folder>
+            <file name="LICENSE.txt" uri="studio:/sdk/util/third_party/cmsis/nn/LICENSE.txt"/>
+          </folder>
+          <folder name="lib">
+            <folder name="gcc">
+              <folder name="cortex-m4">
+                <file name="libcmsis-nn.a" uri="studio:/sdk/util/third_party/cmsis/lib/gcc/cortex-m4/libcmsis-nn.a"/>
+              </folder>
+            </folder>
+          </folder>
+        </folder>
+        <folder name="segger">
+          <folder name="systemview">
+            <folder name="SEGGER">
+              <file name="SEGGER_RTT.c" uri="studio:/sdk/util/third_party/segger/systemview/SEGGER/SEGGER_RTT.c"/>
+              <file name="SEGGER.h" uri="studio:/sdk/util/third_party/segger/systemview/SEGGER/SEGGER.h"/>
+              <file name="SEGGER_RTT.h" uri="studio:/sdk/util/third_party/segger/systemview/SEGGER/SEGGER_RTT.h"/>
+              <file name="sl_rtt_buffer_index.h" uri="studio:/sdk/util/third_party/segger/systemview/SEGGER/sl_rtt_buffer_index.h"/>
+            </folder>
+          </folder>
+        </folder>
+      </folder>
+    </folder>
+  </folder>
+  <file name="accelerometer.c" linked="false" uri="studio:/project/accelerometer.c"/>
+  <file name="app.c" linked="false" uri="studio:/project/app.c"/>
+  <file name="main.c" generated="true" linked="false"/>
+  <file name="predictor.cc" linked="false" uri="studio:/project/predictor.cc"/>
+  <file name="rgb_led.c" linked="false" uri="studio:/project/rgb_led.c"/>
+  <file name="accelerometer.h" linked="false" uri="studio:/project/accelerometer.h"/>
+  <file name="app.h" linked="false" uri="studio:/project/app.h"/>
+  <file name="constants.h" linked="false" uri="studio:/project/constants.h"/>
+  <file name="magic_wand.h" linked="false" uri="studio:/project/magic_wand.h"/>
+  <file name="predictor.h" linked="false" uri="studio:/project/predictor.h"/>
+  <file name="rgb_led.h" linked="false" uri="studio:/project/rgb_led.h"/>
+  <file name="readme.md" linked="false" uri="studio:/project/readme.md"/>
+  <excludedPath>simplicity_sdk_2025.6.3/util/third_party/cmsis/nn/LICENSE.txt</excludedPath>
+  <includePath uri="studio:/project/"/>
+  <includePath uri="studio:/sdk/extension/aiml-extension/inc/drivers/imu"/>
+  <includePath uri="studio:/sdk/extension/aiml-extension/third_party/flatbuffers/include"/>
+  <includePath uri="studio:/sdk/extension/aiml-extension/third_party/gemmlowp"/>
+  <includePath uri="studio:/sdk/extension/aiml-extension/third_party/ruy"/>
+  <includePath uri="studio:/sdk/extension/aiml-extension/inc/tflite"/>
+  <includePath uri="studio:/sdk/extension/aiml-extension/third_party/tflite-micro"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver/CMSIS/Driver/Include"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/cmsis_driver"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_api/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/common/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/iostream/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/rom_driver/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/chip/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/peripheral_drivers/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/board/silabs/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/core/config"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/clock_manager/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/unified_peripheral_drivers/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/hardware_drivers/icm40627/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/hardware_drivers/rgb_led/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/service/sleeptimer/inc"/>
+  <includePath uri="studio:/sdk/extension/wiseconnect/components/device/silabs/si91x/mcu/drivers/systemlevel/inc"/>
+  <includePath uri="studio:/sdk/platform/common/inc"/>
+  <includePath uri="studio:/sdk/platform/bootloader/gpio/gpio-activation"/>
+  <includePath uri="studio:/sdk/platform/CMSIS/Core/Include"/>
+  <includePath uri="studio:/sdk/util/third_party/cmsis/nn"/>
+  <includePath uri="studio:/sdk/util/third_party/cmsis/nn/Include"/>
+  <includePath uri="studio:/sdk/platform/compute/util/inc"/>
+  <includePath uri="studio:/sdk/platform/compute/driver/mvp/inc"/>
+  <includePath uri="studio:/sdk/platform/emlib/inc"/>
+  <includePath uri="studio:/sdk/platform/service/iostream/inc"/>
+  <includePath uri="studio:/sdk/platform/compute/math/inc"/>
+  <includePath uri="studio:/sdk/platform/compute/math/mvp/inc"/>
+  <includePath uri="studio:/sdk/platform/compute/nn/mvp/inc"/>
+  <includePath uri="studio:/sdk/platform/compute/nn/inc"/>
+  <includePath uri="studio:/sdk/util/third_party/segger/systemview/SEGGER"/>
+  <includePath uri="studio:/sdk/platform/service/sl_main/inc"/>
+  <includePath uri="studio:/sdk/platform/service/sl_main/src"/>
+  <includePath uri="studio:/sdk/platform/service/sleeptimer/inc"/>
+  <macroDefinition name="IMU_interrupt_PIN" value="3"/>
+  <macroDefinition name="IMU_interrupt_PORT" value="UULP_VBAT"/>
+  <macroDefinition name="SUPPORT_CPLUSPLUS" value="1"/>
+  <macroDefinition name="TF_LITE_MCU_DEBUG_LOG"/>
+  <macroDefinition name="TF_LITE_STATIC_MEMORY"/>
+  <macroDefinition name="CMSIS_NN"/>
+  <macroDefinition name="SIWG917M111MGTBA"/>
+  <macroDefinition name="SLI_SI917" value="1"/>
+  <macroDefinition name="SLI_SI917B0" value="1"/>
+  <macroDefinition name="SLI_SI91X_MCU_ENABLE_FLASH_BASED_EXECUTION" value="1"/>
+  <macroDefinition name="SLI_SI91X_MCU_EXTERNAL_LDO_FOR_PSRAM" value="1"/>
+  <macroDefinition name="SI917_DEVKIT"/>
+  <macroDefinition name="SLI_SI91X_MCU_COMMON_FLASH_MODE" value="1"/>
+  <macroDefinition name="SLI_SI91X_MCU_CONFIG_RADIO_BOARD_BASE_VER" value="1"/>
+  <macroDefinition name="SLI_SI91X_MCU_CONFIG_RADIO_BOARD_VER2" value="1"/>
+  <macroDefinition name="SL_BOARD_NAME" value="&quot;BRD2605A&quot;"/>
+  <macroDefinition name="SL_BOARD_REV" value="&quot;A02&quot;"/>
+  <macroDefinition name="__FREERTOS_OS_WISECONNECT" value="1"/>
+  <macroDefinition name="CLOCK_ROMDRIVER_PRESENT"/>
+  <macroDefinition name="ULPSS_CLOCK_ROMDRIVER_PRESENT"/>
+  <macroDefinition name="SL_SI91X_BOARD_INIT"/>
+  <macroDefinition name="SRAM_BASE" value="0x0cUL"/>
+  <macroDefinition name="SRAM_SIZE" value="0x2fc00UL"/>
+  <macroDefinition name="SLI_CODE_CLASSIFICATION_DISABLE"/>
+  <macroDefinition name="SLI_SI91X_MCU_ENABLE_IPMU_APIS"/>
+  <macroDefinition name="SL_SI91X_SOC_MODE"/>
+  <macroDefinition name="CRC_ROMDRIVER_PRESENT"/>
+  <macroDefinition name="GPDMA_ROMDRIVER_PRESENT"/>
+  <macroDefinition name="SPI_MULTI_SLAVE"/>
+  <macroDefinition name="DEBUG_ENABLE" value="1"/>
+  <macroDefinition name="DEBUG_UART" value="1"/>
+  <macroDefinition name="ENABLE_DEBUG_MODULE" value="1"/>
+  <macroDefinition name="SL_SI91X_SI917_RAM_MEM_CONFIG" value="1"/>
+  <macroDefinition name="UDMA_ROMDRIVER_PRESENT"/>
+  <macroDefinition name="__STATIC_INLINE" value="static inline"/>
+  <macroDefinition name="SI917"/>
+  <macroDefinition name="SLI_SI91X_MCU_INTERFACE"/>
+  <macroDefinition name="TA_DEEP_SLEEP_COMMON_FLASH"/>
+  <macroDefinition name="SI917_RGB_DRIVER_OLD" value="1"/>
+  <macroDefinition name="SL_SI91X_REQUIRES_INTF_PLL"/>
+  <macroDefinition name="SL_SI91X_SSI_DMA"/>
+  <macroDefinition name="SSI_CONFIG"/>
+  <macroDefinition name="SSI_DUAL_QUAD_COMPONENT"/>
+  <macroDefinition name="SSI_INSTANCE_CONFIG" value="1"/>
+  <macroDefinition name="SI91X_PLATFORM" value="1"/>
+  <macroDefinition name="SI91X_SYSRTC_PRESENT" value="1"/>
+  <macroDefinition name="SL_SLEEP_TIMER"/>
+  <macroDefinition name="__WEAK" value="__attribute__((weak))"/>
+  <macroDefinition name="PLL_ROMDRIVER_PRESENT"/>
+  <macroDefinition name="BTL_GPIO_ACTIVATION" value="1"/>
+  <macroDefinition name="SL_COMPONENT_CATALOG_PRESENT"/>
+  <macroDefinition name="RTT_USE_ASM" value="0"/>
+  <macroDefinition name="SEGGER_RTT_SECTION" value="&quot;SEGGER_RTT&quot;"/>
+  <macroDefinition name="SL_CODE_COMPONENT_CORE" value="core"/>
+  <macroDefinition name="SL_CODE_COMPONENT_SLEEPTIMER" value="sleeptimer"/>
+  <libraryFile uri="studio:/sdk/extension/aiml-extension/lib/gcc/cortex-m4/libtflm.a"/>
+  <libraryFile name="gcc"/>
+  <libraryFile name="nosys"/>
+  <libraryFile name="c"/>
+  <libraryFile name="m"/>
+  <libraryFile uri="studio:/sdk/util/third_party/cmsis/lib/gcc/cortex-m4/libcmsis-nn.a"/>
+  <libraryFile name="stdc++"/>
+  <toolOption toolId="toolOption.uc.toolchain" optionId="toolOption.uc.toolchain.cpu" value="cortex-m4"/>
+  <toolOption toolId="toolOption.uc.toolchain" optionId="toolOption.uc.toolchain.fpu" value="fpv4-sp"/>
+  <toolOption toolId="toolOption.uc.toolchain" optionId="toolOption.uc.toolchain.float_abi" value="softfp"/>
+  <toolOption toolId="toolOption.uc.linker" optionId="toolOption.uc.linker.linkerScript" value="$project/autogen/linkerfile_SoC.ld"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.function_sections" value="true"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.data_sections" value="true"/>
+  <toolOption toolId="toolOption.uc.linker" optionId="toolOption.uc.linker.nano_c_libs" value="true"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.omit_frame_pointer" value="true"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.no_exceptions" value="true"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.no_rtti" value="true"/>
+  <toolOption toolId="toolOption.uc.linker" optionId="toolOption.uc.linker.generateMapFile" value="true"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.c_standard" value="c18"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.cxx_standard" value="c++17"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.warnings.all" value="true"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.warnings.extra" value="true"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.warnings.pedantic" value="false"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.warnings.are_errors" value="false"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.optimization" value="size"/>
+  <toolOption toolId="toolOption.uc.compiler" optionId="toolOption.uc.compiler.debug_level" value="default"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.assembler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.assembler.floatingpoint.type" value="floatingpoint.type.softfp"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.assembler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.assembler.floatingpoint.enable" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.floatingpoint.type" value="floatingpoint.type.softfp"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.floatingpoint.type" value="floatingpoint.type.softfp"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.floatingpoint.enable" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.floatingpoint.enable" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.floatingpoint.type" value="floatingpoint.type.softfp"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.floatingpoint.type" value="floatingpoint.type.softfp"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.floatingpoint.enable" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.floatingpoint.enable" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.toolchain.exe" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.toolchain.debug.level" value="com.silabs.ide.si32.gcc.cdt.managedbuild.toolchain.debug.level.default"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.misc.dialect" value="gnu.c.compiler.dialect.c18"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.misc.dialect" value="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.misc.dialect.cpp17"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.no_rtti" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.no_exceptions" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.optimization.level" value="gnu.c.optimization.level.size"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.optimization.level" value="gnu.cpp.compiler.optimization.level.size"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.optimization.datasect" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.optimization.datasect" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.optimization.functionsects" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.optimization.functionsects" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.optimization.omitframepointer" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.optimization.omitframepointer" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="gnu.c.compiler.option.warnings.allwarn" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="gnu.cpp.compiler.option.warnings.allwarn" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="gnu.c.compiler.option.warnings.extrawarn" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="gnu.cpp.compiler.option.warnings.extrawarn" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="gnu.c.compiler.option.warnings.toerrors" value="false"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="gnu.cpp.compiler.option.warnings.toerrors" value="false"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="gnu.c.compiler.option.warnings.pedantic" value="false"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="gnu.cpp.compiler.option.warnings.pedantic" value="false"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.toolchain.exe" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.script" value="&quot;${workspace_loc:/${ProjName}/autogen/linkerfile_SoC.ld}&quot;"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.toolchain.exe" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.usescript" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.clibs" value="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.nanospec"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.clibs" value="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.nanospec"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.map" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.map" value="true"/>
+  <toolOption toolId="makefile.arm.gcc.compiler" optionId="misc">
+    <toolListOption value="-Wall -Werror"/>
+    <toolListOption value="-Wno-unused-parameter"/>
+    <toolListOption value="-mfp16-format=ieee"/>
+    <toolListOption value="-Wno-missing-field-initializers"/>
+    <toolListOption value="-Wno-error=deprecated-declarations"/>
+    <toolListOption value="-mcpu=cortex-m4"/>
+    <toolListOption value="-fno-lto"/>
+    <toolListOption value="--specs=nano.specs"/>
+  </toolOption>
+  <toolOption toolId="makefile.host.gcc.compiler" optionId="misc">
+    <toolListOption value="-Wall -Werror"/>
+    <toolListOption value="-Wno-unused-parameter"/>
+    <toolListOption value="-mfp16-format=ieee"/>
+    <toolListOption value="-Wno-missing-field-initializers"/>
+    <toolListOption value="-Wno-error=deprecated-declarations"/>
+    <toolListOption value="-mcpu=cortex-m4"/>
+    <toolListOption value="--specs=nano.specs"/>
+  </toolOption>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.compiler.base" optionId="com.silabs.gnu.c.compiler.option.misc.otherlist">
+    <toolListOption value="-Wall -Werror"/>
+    <toolListOption value="-Wno-unused-parameter"/>
+    <toolListOption value="-mfp16-format=ieee"/>
+    <toolListOption value="-Wno-missing-field-initializers"/>
+    <toolListOption value="-Wno-error=deprecated-declarations"/>
+    <toolListOption value="-mcpu=cortex-m4"/>
+    <toolListOption value="-fno-lto"/>
+    <toolListOption value="--specs=nano.specs"/>
+    <toolListOption value="-c"/>
+    <toolListOption value="-fmessage-length=0"/>
+  </toolOption>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.compiler.base" optionId="com.silabs.gnu.cpp.compiler.option.misc.otherlist">
+    <toolListOption value="-Wall -Werror"/>
+    <toolListOption value="-Wno-unused-parameter"/>
+    <toolListOption value="-mfp16-format=ieee"/>
+    <toolListOption value="-Wno-missing-field-initializers"/>
+    <toolListOption value="-Wno-error=deprecated-declarations"/>
+    <toolListOption value="-mcpu=cortex-m4"/>
+    <toolListOption value="-fno-lto"/>
+    <toolListOption value="--specs=nano.specs"/>
+    <toolListOption value="-c"/>
+    <toolListOption value="-fmessage-length=0"/>
+  </toolOption>
+  <toolOption toolId="makefile.arm.gcc.linker" optionId="misc">
+    <toolListOption value="-u _printf_float"/>
+    <toolListOption value="-fno-lto"/>
+    <toolListOption value="-Wl,--gc-sections"/>
+  </toolOption>
+  <toolOption toolId="makefile.host.gcc.linker" optionId="misc">
+    <toolListOption value="-u _printf_float"/>
+  </toolOption>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.base" optionId="com.silabs.gnu.c.link.option.ldflags">
+    <toolListOption value="-u _printf_float"/>
+    <toolListOption value="-fno-lto"/>
+    <toolListOption value="-Wl,--no-warn-rwx-segments"/>
+  </toolOption>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.base" optionId="com.silabs.gnu.cpp.link.option.flags">
+    <toolListOption value="-u _printf_float"/>
+    <toolListOption value="-fno-lto"/>
+    <toolListOption value="-Wl,--no-warn-rwx-segments"/>
+  </toolOption>
+  <toolOption toolId="studio.ide.project" optionId="device_opn" value="siwg917m111mgtba"/>
+  <toolOption toolId="makefile.arm.gcc.assembler" optionId="misc">
+    <toolListOption value="-x assembler-with-cpp"/>
+  </toolOption>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.circulardependency" value="true"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.base" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.c.linker.nostdlibs" value="false"/>
+  <toolOption toolId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker" optionId="com.silabs.ide.si32.gcc.cdt.managedbuild.tool.gnu.cpp.linker.circulardependency" value="true"/>
+</project>
